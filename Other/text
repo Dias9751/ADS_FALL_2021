@@ -1,1 +1,5 @@
-
+Visual Studio Code or Clion
+MinGW (for C++) (это нужен для компиляций)
+github: uzakbai.dias@gmail.com             пароль: KazakpizGoi6333
+для компиляций: .\a.exe 
+                g++ имя файла.cpp     потом (< оутпутты жазу ушын или > инпут кыргызу ушын)  имяфайла
